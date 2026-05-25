@@ -1,2 +1,2 @@
 @echo off
-shutdown /s /t 2
+shutdown /s /t 0
